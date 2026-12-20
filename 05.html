@@ -3,6 +3,24 @@
 
 <head>
     <meta charset="UTF-8">
+    <!-- Google Tag Manager -->
+<script>
+(function(w,d,s,l,i){
+    w[l]=w[l]||[];
+    w[l].push({
+        'gtm.start':new Date().getTime(),
+        event:'gtm.js'
+    });
+    var f=d.getElementsByTagName(s)[0],
+        j=d.createElement(s),
+        dl=l!='dataLayer'?'&l='+l:'';
+    j.async=true;
+    j.src='https://www.googletagmanager.com/gtm.js?id='+i+dl;
+    f.parentNode.insertBefore(j,f);
+})(window,document,'script','dataLayer','GTM-N3NS94MQ');
+</script>
+<!-- End Google Tag Manager -->
+
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>活動剪影-國立聯合大學數位行銷實務</title>
     <meta name="description" content="國立聯合大學數位行銷實務課程活動剪影，展示課程中各項活動與學生活動紀錄">
@@ -11,12 +29,32 @@
         rel="stylesheet">
     <link rel="stylesheet" href="./css/style.css">
     <link rel="stylesheet" href="./css/05.css">
-    <%- include('partials/ga.html') %>
 </head>
 
 <body>
+    <noscript>
+    <iframe
+        src="https://www.googletagmanager.com/ns.html?id=GTM-N3NS94MQ"
+        height="0"
+        width="0"
+        style="display:none;visibility:hidden">
+    </iframe>
+</noscript>
+
     <!-- 引入header -->
-    <%- include('partials/header.html') %>
+        <header>
+        <h1>數位行銷<span>實務</span></h1>
+    </header>
+    <nav>
+        <button class="menu-toggle">☰</button>
+        <a href="index.html">學習技能</a>
+        <a href="02.html">課程特色</a>
+        <a href="03.html">常見問題</a>
+        <a href="04.html">線上提問</a>
+        <a href="05.html" class="active" aria-current="page">活動剪影</a>
+    </nav>
+    <script src="./js/script.js" defer></script>
+
     <main>
         <div class="page-title">
             <div class="container">
@@ -36,7 +74,15 @@
         </div>
     </main>
     <!-- 引入頁尾 -->
-    <%- include('partials/footer.html') %>
+        <footer>
+        <h3>國立聯合大學 數位行銷實務</h3>
+        <p>授課單位：國立聯合大學 <a
+                href="https://www.google.com/maps/search/?api=1&amp;query=%E5%9C%8B%E7%AB%8B%E8%81%AF%E5%90%88%E5%A4%A7%E5%AD%B8"
+                target="_blank">Google Map</a></p>
+        <small>本網頁內容為國立聯合大學數位行銷實務課程教材，僅供學習使用</small>
+        <p style="font-size: 16px;">使用者：王文惠</p>
+    </footer>
+
 </body>
 
 </html>
